@@ -7,7 +7,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# Load the Titanic dataset
+Load the Titanic dataset
 titanic_data = pd.read_csv('titanic.csv')
 
 # Display basic information about the dataset
